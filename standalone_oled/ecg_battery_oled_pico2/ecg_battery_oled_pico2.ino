@@ -1,4 +1,4 @@
-// Standalone 9 V Battery-Powered Lead II ECG Firmware
+// Standalone 9 V Battery-Powered Lead I ECG Firmware
 // Board: Raspberry Pi Pico 2 (RP2350)
 // Display: 128x64 SSD1306 I2C OLED (SDA = GP16, SCL = GP17, addr = 0x3C)
 // Input: INA826 two-stage AFE output on GP26 (ADC0, 12-bit)

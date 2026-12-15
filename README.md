@@ -1,11 +1,11 @@
-# INA826 Three-Electrode Lead II ECG
+# INA826 Three-Electrode Lead I ECG
 
 A three-electrode electrocardiogram (ECG) built around a Texas Instruments **INA826** instrumentation amplifier, active right-leg drive (RLD), and a **Raspberry Pi Pico 2 (RP2350)**.
 
 This repository contains both stages of the project developed for UCLA BE 121 (Biomedical Instrumentation):
 
 1. **`desktop_processing/`** — Desktop-tethered version streaming 12-bit oversampled ECG readings over USB serial (1 Mbaud) to a **Processing** sketch with real-time waveform plotting, 1024-point FFT spectrum overlay, and spacebar trace export.
-2. **`standalone_oled/`** — Standalone, **9 V battery-powered** Lead II ECG using an **LM317** linear regulator (`9 V -> 3.38 V`) and a **128×64 SSD1306 I2C OLED** rendering live P, QRS, and T waves with no laptop or mains connection (while still optionally mirroring over USB serial for side-by-side Processing validation).
+2. **`standalone_oled/`** — Standalone, **9 V battery-powered** Lead I ECG using an **LM317** linear regulator (`9 V -> 3.38 V`) and a **128×64 SSD1306 I2C OLED** rendering live P, QRS, and T waves with no laptop or mains connection (while still optionally mirroring over USB serial for side-by-side Processing validation).
 
 ---
 
