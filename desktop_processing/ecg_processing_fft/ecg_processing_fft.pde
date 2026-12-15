@@ -68,16 +68,19 @@ void serialEvent(Serial port) {
     String[] receivedData = split(inputString, '\n');
 
     if (receivedData.length > 1) {
-      int numNewData = receivedData.length - 1;
+      int numNewData = min(receivedData.length - 1, WIDTH);
 
       // Shift history left
       for (int i = 0; i < WIDTH - numNewData; i++) {
         heartBeatData[i] = heartBeatData[i + numNewData];
       }
 
-      // Append new samples on the right
+      // Append new samples on the right (guarding against malformed first-packet fragments)
       for (int i = 0; i < numNewData; i++) {
-        heartBeatData[WIDTH - numNewData + i] = float(receivedData[i]);
+        float val = float(receivedData[i]);
+        if (!Float.isNaN(val)) {
+          heartBeatData[WIDTH - numNewData + i] = val;
+        }
       }
 
       newData = true;

@@ -44,7 +44,7 @@ INA826_ECG/
 * For `desktop_processing/`: install [Processing 4](https://processing.org/).
 
 ### 1. Desktop Processing + FFT Version
-1. Flash `desktop_processing/ecg_serial_pico2/ecg_serial_pico2.ino` to the Raspberry Pi Pico 2.
+1. Flash `desktop_processing/ecg_serial_pico2/ecg_serial_pico2.ino` to the Raspberry Pi Pico 2 (samples at ~312.5 Hz using a 3.2 ms continuous ADC averaging window and sends batches of **5 points** per `'A'` frame delimiter for ~62.5 redraws/s, matching Processing's 60 fps display rate and showing ~3 heartbeats across the 1024-pixel window).
 2. Open `desktop_processing/ecg_processing_fft/ecg_processing_fft.pde` in Processing.
 3. Run the sketch once to inspect `printArray(Serial.list())` in the console, update `Serial.list()[...]` to match your Pico 2 COM port, and run again.
 4. Press **`Space`** at any time to save the current 1024-sample window to `ECG_Trace_<day>_<millis>.txt`.

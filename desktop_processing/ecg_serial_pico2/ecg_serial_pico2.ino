@@ -4,8 +4,8 @@
 
 const uint8_t electrodePin = 26;  // GP26 (ADC0) connected to INA826 AFE output
 int count = 0;
-int maxCount = 1;
-const uint32_t delayTime = 3200;  // Averaging window in microseconds (~312 Hz)
+const int maxCount = 5;           // Batch 5 samples per 'A' delimiter (~62.5 redraws/s for 60 fps Processing)
+const uint32_t delayTime = 3200;  // Averaging window in microseconds (~312.5 samples/s)
 
 void setup() {
   Serial.begin(1000000);
