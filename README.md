@@ -61,4 +61,5 @@ INA826_ECG/
 
 ## Acknowledgments & Attribution
 * ECG instrumentation amplifier and active right-leg drive circuit adapted from the **Texas Instruments INA826** datasheet reference application circuit.
+* 1-D FFT routine in `ecg_processing_fft.pde` provided by **Dr. Jacob Schmidt** (UCLA BE 121).
 * Developed as part of **UCLA BE 121 (Biomedical Instrumentation)**.

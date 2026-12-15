@@ -109,7 +109,7 @@ void fillFData() {
   }
 }
 
-// 1-D In-Place Fast Fourier Transform
+// 1-D In-Place Fast Fourier Transform (provided by Dr. Jacob Schmidt, UCLA BE 121)
 // Acts on Fdata[pts][2] where pts = 2^m (e.g. m = 10 for 1024 points).
 // Fdata[i][0] = real (cosine), Fdata[i][1] = imaginary (sine).
 // dir = 1 for forward FFT, -1 for inverse FFT.
